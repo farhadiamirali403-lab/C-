@@ -1,0 +1,17 @@
+D:\school progict\C#\app s\app s\bin\Debug\net8.0-windows\app s.exe
+D:\school progict\C#\app s\app s\bin\Debug\net8.0-windows\app s.deps.json
+D:\school progict\C#\app s\app s\bin\Debug\net8.0-windows\app s.runtimeconfig.json
+D:\school progict\C#\app s\app s\bin\Debug\net8.0-windows\app s.dll
+D:\school progict\C#\app s\app s\bin\Debug\net8.0-windows\app s.pdb
+D:\school progict\C#\app s\app s\obj\Debug\net8.0-windows\app_s.Form1.resources
+D:\school progict\C#\app s\app s\obj\Debug\net8.0-windows\app s.csproj.GenerateResource.cache
+D:\school progict\C#\app s\app s\obj\Debug\net8.0-windows\app s.GeneratedMSBuildEditorConfig.editorconfig
+D:\school progict\C#\app s\app s\obj\Debug\net8.0-windows\app s.AssemblyInfoInputs.cache
+D:\school progict\C#\app s\app s\obj\Debug\net8.0-windows\app s.AssemblyInfo.cs
+D:\school progict\C#\app s\app s\obj\Debug\net8.0-windows\app s.csproj.CoreCompileInputs.cache
+D:\school progict\C#\app s\app s\obj\Debug\net8.0-windows\app s.dll
+D:\school progict\C#\app s\app s\obj\Debug\net8.0-windows\refint\app s.dll
+D:\school progict\C#\app s\app s\obj\Debug\net8.0-windows\app s.pdb
+D:\school progict\C#\app s\app s\obj\Debug\net8.0-windows\app s.genruntimeconfig.cache
+D:\school progict\C#\app s\app s\obj\Debug\net8.0-windows\ref\app s.dll
+D:\school progict\C#\app s\app s\obj\Debug\net8.0-windows\app_s.Properties.Resources.resources

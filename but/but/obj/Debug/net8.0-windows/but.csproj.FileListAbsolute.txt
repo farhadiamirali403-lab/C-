@@ -1,0 +1,16 @@
+D:\school progict\C#\but\but\bin\Debug\net8.0-windows\but.exe
+D:\school progict\C#\but\but\bin\Debug\net8.0-windows\but.deps.json
+D:\school progict\C#\but\but\bin\Debug\net8.0-windows\but.runtimeconfig.json
+D:\school progict\C#\but\but\bin\Debug\net8.0-windows\but.dll
+D:\school progict\C#\but\but\bin\Debug\net8.0-windows\but.pdb
+D:\school progict\C#\but\but\obj\Debug\net8.0-windows\but.Form1.resources
+D:\school progict\C#\but\but\obj\Debug\net8.0-windows\but.csproj.GenerateResource.cache
+D:\school progict\C#\but\but\obj\Debug\net8.0-windows\but.GeneratedMSBuildEditorConfig.editorconfig
+D:\school progict\C#\but\but\obj\Debug\net8.0-windows\but.AssemblyInfoInputs.cache
+D:\school progict\C#\but\but\obj\Debug\net8.0-windows\but.AssemblyInfo.cs
+D:\school progict\C#\but\but\obj\Debug\net8.0-windows\but.csproj.CoreCompileInputs.cache
+D:\school progict\C#\but\but\obj\Debug\net8.0-windows\but.dll
+D:\school progict\C#\but\but\obj\Debug\net8.0-windows\refint\but.dll
+D:\school progict\C#\but\but\obj\Debug\net8.0-windows\but.pdb
+D:\school progict\C#\but\but\obj\Debug\net8.0-windows\but.genruntimeconfig.cache
+D:\school progict\C#\but\but\obj\Debug\net8.0-windows\ref\but.dll

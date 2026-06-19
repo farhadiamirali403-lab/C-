@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "hrakat moues/1.0.0": {
+        "runtime": {
+          "hrakat moues.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "hrakat moues/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

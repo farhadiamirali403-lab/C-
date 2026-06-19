@@ -1,0 +1,23 @@
+D:\school progict\C#\mashin hesab\mashin hesab\bin\Debug\net8.0-windows\mashin hesab.exe
+D:\school progict\C#\mashin hesab\mashin hesab\bin\Debug\net8.0-windows\mashin hesab.deps.json
+D:\school progict\C#\mashin hesab\mashin hesab\bin\Debug\net8.0-windows\mashin hesab.runtimeconfig.json
+D:\school progict\C#\mashin hesab\mashin hesab\bin\Debug\net8.0-windows\mashin hesab.dll
+D:\school progict\C#\mashin hesab\mashin hesab\bin\Debug\net8.0-windows\mashin hesab.pdb
+D:\school progict\C#\mashin hesab\mashin hesab\bin\Debug\net8.0-windows\aa\mashin hesab.resources.dll
+D:\school progict\C#\mashin hesab\mashin hesab\bin\Debug\net8.0-windows\fa-IR\mashin hesab.resources.dll
+D:\school progict\C#\mashin hesab\mashin hesab\obj\Debug\net8.0-windows\mashin_hesab.Form1.resources
+D:\school progict\C#\mashin hesab\mashin hesab\obj\Debug\net8.0-windows\mashin_hesab.Form1.aa.resources
+D:\school progict\C#\mashin hesab\mashin hesab\obj\Debug\net8.0-windows\mashin_hesab.Form1.fa-IR.resources
+D:\school progict\C#\mashin hesab\mashin hesab\obj\Debug\net8.0-windows\mashin hesab.csproj.GenerateResource.cache
+D:\school progict\C#\mashin hesab\mashin hesab\obj\Debug\net8.0-windows\mashin hesab.GeneratedMSBuildEditorConfig.editorconfig
+D:\school progict\C#\mashin hesab\mashin hesab\obj\Debug\net8.0-windows\mashin hesab.AssemblyInfoInputs.cache
+D:\school progict\C#\mashin hesab\mashin hesab\obj\Debug\net8.0-windows\mashin hesab.AssemblyInfo.cs
+D:\school progict\C#\mashin hesab\mashin hesab\obj\Debug\net8.0-windows\mashin hesab.csproj.CoreCompileInputs.cache
+D:\school progict\C#\mashin hesab\mashin hesab\obj\Debug\net8.0-windows\aa\mashin hesab.resources.dll
+D:\school progict\C#\mashin hesab\mashin hesab\obj\Debug\net8.0-windows\fa-IR\mashin hesab.resources.dll
+D:\school progict\C#\mashin hesab\mashin hesab\obj\Debug\net8.0-windows\mashin hesab.dll
+D:\school progict\C#\mashin hesab\mashin hesab\obj\Debug\net8.0-windows\refint\mashin hesab.dll
+D:\school progict\C#\mashin hesab\mashin hesab\obj\Debug\net8.0-windows\mashin hesab.pdb
+D:\school progict\C#\mashin hesab\mashin hesab\obj\Debug\net8.0-windows\mashin hesab.genruntimeconfig.cache
+D:\school progict\C#\mashin hesab\mashin hesab\obj\Debug\net8.0-windows\ref\mashin hesab.dll
+D:\school progict\C#\mashin hesab\mashin hesab\obj\Debug\net8.0-windows\mashin_hesab.Properties.Resources.resources

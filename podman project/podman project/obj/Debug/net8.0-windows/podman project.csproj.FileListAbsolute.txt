@@ -1,0 +1,17 @@
+D:\school progict\C#\podman project\podman project\bin\Debug\net8.0-windows\podman project.exe
+D:\school progict\C#\podman project\podman project\bin\Debug\net8.0-windows\podman project.deps.json
+D:\school progict\C#\podman project\podman project\bin\Debug\net8.0-windows\podman project.runtimeconfig.json
+D:\school progict\C#\podman project\podman project\bin\Debug\net8.0-windows\podman project.dll
+D:\school progict\C#\podman project\podman project\bin\Debug\net8.0-windows\podman project.pdb
+D:\school progict\C#\podman project\podman project\obj\Debug\net8.0-windows\podman_project.Form1.resources
+D:\school progict\C#\podman project\podman project\obj\Debug\net8.0-windows\podman_project.Properties.Resources.resources
+D:\school progict\C#\podman project\podman project\obj\Debug\net8.0-windows\podman project.csproj.GenerateResource.cache
+D:\school progict\C#\podman project\podman project\obj\Debug\net8.0-windows\podman project.GeneratedMSBuildEditorConfig.editorconfig
+D:\school progict\C#\podman project\podman project\obj\Debug\net8.0-windows\podman project.AssemblyInfoInputs.cache
+D:\school progict\C#\podman project\podman project\obj\Debug\net8.0-windows\podman project.AssemblyInfo.cs
+D:\school progict\C#\podman project\podman project\obj\Debug\net8.0-windows\podman project.csproj.CoreCompileInputs.cache
+D:\school progict\C#\podman project\podman project\obj\Debug\net8.0-windows\podman project.dll
+D:\school progict\C#\podman project\podman project\obj\Debug\net8.0-windows\refint\podman project.dll
+D:\school progict\C#\podman project\podman project\obj\Debug\net8.0-windows\podman project.pdb
+D:\school progict\C#\podman project\podman project\obj\Debug\net8.0-windows\podman project.genruntimeconfig.cache
+D:\school progict\C#\podman project\podman project\obj\Debug\net8.0-windows\ref\podman project.dll

@@ -1,0 +1,17 @@
+D:\school progict\C#\login\login\bin\Debug\net8.0-windows\login.exe
+D:\school progict\C#\login\login\bin\Debug\net8.0-windows\login.deps.json
+D:\school progict\C#\login\login\bin\Debug\net8.0-windows\login.runtimeconfig.json
+D:\school progict\C#\login\login\bin\Debug\net8.0-windows\login.dll
+D:\school progict\C#\login\login\bin\Debug\net8.0-windows\login.pdb
+D:\school progict\C#\login\login\obj\Debug\net8.0-windows\login.Form1.resources
+D:\school progict\C#\login\login\obj\Debug\net8.0-windows\login.Properties.Resources.resources
+D:\school progict\C#\login\login\obj\Debug\net8.0-windows\login.csproj.GenerateResource.cache
+D:\school progict\C#\login\login\obj\Debug\net8.0-windows\login.GeneratedMSBuildEditorConfig.editorconfig
+D:\school progict\C#\login\login\obj\Debug\net8.0-windows\login.AssemblyInfoInputs.cache
+D:\school progict\C#\login\login\obj\Debug\net8.0-windows\login.AssemblyInfo.cs
+D:\school progict\C#\login\login\obj\Debug\net8.0-windows\login.csproj.CoreCompileInputs.cache
+D:\school progict\C#\login\login\obj\Debug\net8.0-windows\login.dll
+D:\school progict\C#\login\login\obj\Debug\net8.0-windows\refint\login.dll
+D:\school progict\C#\login\login\obj\Debug\net8.0-windows\login.pdb
+D:\school progict\C#\login\login\obj\Debug\net8.0-windows\login.genruntimeconfig.cache
+D:\school progict\C#\login\login\obj\Debug\net8.0-windows\ref\login.dll

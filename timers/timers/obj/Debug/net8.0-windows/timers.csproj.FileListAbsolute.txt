@@ -1,0 +1,16 @@
+D:\school progict\C#\timers\timers\bin\Debug\net8.0-windows\timers.exe
+D:\school progict\C#\timers\timers\bin\Debug\net8.0-windows\timers.deps.json
+D:\school progict\C#\timers\timers\bin\Debug\net8.0-windows\timers.runtimeconfig.json
+D:\school progict\C#\timers\timers\bin\Debug\net8.0-windows\timers.dll
+D:\school progict\C#\timers\timers\bin\Debug\net8.0-windows\timers.pdb
+D:\school progict\C#\timers\timers\obj\Debug\net8.0-windows\timers.Form1.resources
+D:\school progict\C#\timers\timers\obj\Debug\net8.0-windows\timers.csproj.GenerateResource.cache
+D:\school progict\C#\timers\timers\obj\Debug\net8.0-windows\timers.GeneratedMSBuildEditorConfig.editorconfig
+D:\school progict\C#\timers\timers\obj\Debug\net8.0-windows\timers.AssemblyInfoInputs.cache
+D:\school progict\C#\timers\timers\obj\Debug\net8.0-windows\timers.AssemblyInfo.cs
+D:\school progict\C#\timers\timers\obj\Debug\net8.0-windows\timers.csproj.CoreCompileInputs.cache
+D:\school progict\C#\timers\timers\obj\Debug\net8.0-windows\timers.dll
+D:\school progict\C#\timers\timers\obj\Debug\net8.0-windows\refint\timers.dll
+D:\school progict\C#\timers\timers\obj\Debug\net8.0-windows\timers.pdb
+D:\school progict\C#\timers\timers\obj\Debug\net8.0-windows\timers.genruntimeconfig.cache
+D:\school progict\C#\timers\timers\obj\Debug\net8.0-windows\ref\timers.dll

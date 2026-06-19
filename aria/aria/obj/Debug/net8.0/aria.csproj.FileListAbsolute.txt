@@ -1,0 +1,14 @@
+D:\school progict\C#\aria\aria\bin\Debug\net8.0\aria.exe
+D:\school progict\C#\aria\aria\bin\Debug\net8.0\aria.deps.json
+D:\school progict\C#\aria\aria\bin\Debug\net8.0\aria.runtimeconfig.json
+D:\school progict\C#\aria\aria\bin\Debug\net8.0\aria.dll
+D:\school progict\C#\aria\aria\bin\Debug\net8.0\aria.pdb
+D:\school progict\C#\aria\aria\obj\Debug\net8.0\aria.GeneratedMSBuildEditorConfig.editorconfig
+D:\school progict\C#\aria\aria\obj\Debug\net8.0\aria.AssemblyInfoInputs.cache
+D:\school progict\C#\aria\aria\obj\Debug\net8.0\aria.AssemblyInfo.cs
+D:\school progict\C#\aria\aria\obj\Debug\net8.0\aria.csproj.CoreCompileInputs.cache
+D:\school progict\C#\aria\aria\obj\Debug\net8.0\aria.dll
+D:\school progict\C#\aria\aria\obj\Debug\net8.0\refint\aria.dll
+D:\school progict\C#\aria\aria\obj\Debug\net8.0\aria.pdb
+D:\school progict\C#\aria\aria\obj\Debug\net8.0\aria.genruntimeconfig.cache
+D:\school progict\C#\aria\aria\obj\Debug\net8.0\ref\aria.dll

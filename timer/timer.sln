@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36109.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "timer", "timer\timer.csproj", "{B63C58F9-110E-417C-B326-42EC00E7A97B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B63C58F9-110E-417C-B326-42EC00E7A97B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B63C58F9-110E-417C-B326-42EC00E7A97B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B63C58F9-110E-417C-B326-42EC00E7A97B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B63C58F9-110E-417C-B326-42EC00E7A97B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3342DF5B-FA7C-4B4A-979A-1A6A67F732A4}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,17 @@
+D:\school progict\C#\mashinaaaaaa\mashinaaaaaa\bin\Debug\net8.0-windows\mashinaaaaaa.exe
+D:\school progict\C#\mashinaaaaaa\mashinaaaaaa\bin\Debug\net8.0-windows\mashinaaaaaa.deps.json
+D:\school progict\C#\mashinaaaaaa\mashinaaaaaa\bin\Debug\net8.0-windows\mashinaaaaaa.runtimeconfig.json
+D:\school progict\C#\mashinaaaaaa\mashinaaaaaa\bin\Debug\net8.0-windows\mashinaaaaaa.dll
+D:\school progict\C#\mashinaaaaaa\mashinaaaaaa\bin\Debug\net8.0-windows\mashinaaaaaa.pdb
+D:\school progict\C#\mashinaaaaaa\mashinaaaaaa\obj\Debug\net8.0-windows\mashinaaaaaa.Form1.resources
+D:\school progict\C#\mashinaaaaaa\mashinaaaaaa\obj\Debug\net8.0-windows\mashinaaaaaa.Properties.Resources.resources
+D:\school progict\C#\mashinaaaaaa\mashinaaaaaa\obj\Debug\net8.0-windows\mashinaaaaaa.csproj.GenerateResource.cache
+D:\school progict\C#\mashinaaaaaa\mashinaaaaaa\obj\Debug\net8.0-windows\mashinaaaaaa.GeneratedMSBuildEditorConfig.editorconfig
+D:\school progict\C#\mashinaaaaaa\mashinaaaaaa\obj\Debug\net8.0-windows\mashinaaaaaa.AssemblyInfoInputs.cache
+D:\school progict\C#\mashinaaaaaa\mashinaaaaaa\obj\Debug\net8.0-windows\mashinaaaaaa.AssemblyInfo.cs
+D:\school progict\C#\mashinaaaaaa\mashinaaaaaa\obj\Debug\net8.0-windows\mashinaaaaaa.csproj.CoreCompileInputs.cache
+D:\school progict\C#\mashinaaaaaa\mashinaaaaaa\obj\Debug\net8.0-windows\mashinaaaaaa.dll
+D:\school progict\C#\mashinaaaaaa\mashinaaaaaa\obj\Debug\net8.0-windows\refint\mashinaaaaaa.dll
+D:\school progict\C#\mashinaaaaaa\mashinaaaaaa\obj\Debug\net8.0-windows\mashinaaaaaa.pdb
+D:\school progict\C#\mashinaaaaaa\mashinaaaaaa\obj\Debug\net8.0-windows\mashinaaaaaa.genruntimeconfig.cache
+D:\school progict\C#\mashinaaaaaa\mashinaaaaaa\obj\Debug\net8.0-windows\ref\mashinaaaaaa.dll

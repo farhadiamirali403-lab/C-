@@ -1,0 +1,14 @@
+D:\school progict\C#\ariar\ariar\bin\Debug\net8.0\ariar.exe
+D:\school progict\C#\ariar\ariar\bin\Debug\net8.0\ariar.deps.json
+D:\school progict\C#\ariar\ariar\bin\Debug\net8.0\ariar.runtimeconfig.json
+D:\school progict\C#\ariar\ariar\bin\Debug\net8.0\ariar.dll
+D:\school progict\C#\ariar\ariar\bin\Debug\net8.0\ariar.pdb
+D:\school progict\C#\ariar\ariar\obj\Debug\net8.0\ariar.GeneratedMSBuildEditorConfig.editorconfig
+D:\school progict\C#\ariar\ariar\obj\Debug\net8.0\ariar.AssemblyInfoInputs.cache
+D:\school progict\C#\ariar\ariar\obj\Debug\net8.0\ariar.AssemblyInfo.cs
+D:\school progict\C#\ariar\ariar\obj\Debug\net8.0\ariar.csproj.CoreCompileInputs.cache
+D:\school progict\C#\ariar\ariar\obj\Debug\net8.0\ariar.dll
+D:\school progict\C#\ariar\ariar\obj\Debug\net8.0\refint\ariar.dll
+D:\school progict\C#\ariar\ariar\obj\Debug\net8.0\ariar.pdb
+D:\school progict\C#\ariar\ariar\obj\Debug\net8.0\ariar.genruntimeconfig.cache
+D:\school progict\C#\ariar\ariar\obj\Debug\net8.0\ref\ariar.dll

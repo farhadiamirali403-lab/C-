@@ -1,0 +1,50 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\school progict\\C#\\car\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F2A5C2D0-C0D9-4BCD-82B4-A6B153EDCE1F}|car\\car.csproj|c:\\users\\rog\\desktop\\weeklyplanner\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2A5C2D0-C0D9-4BCD-82B4-A6B153EDCE1F}|car\\car.csproj|d:\\school progict\\c#\\car\\car\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2A5C2D0-C0D9-4BCD-82B4-A6B153EDCE1F}|car\\car.csproj|solutionrelative:car\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ROG\\Desktop\\WeeklyPlanner\\Program.cs",
+              "ToolTip": "C:\\Users\\ROG\\Desktop\\WeeklyPlanner\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T07:23:35.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\school progict\\C#\\car\\car\\Program.cs",
+              "RelativeDocumentMoniker": "car\\Program.cs",
+              "ToolTip": "D:\\school progict\\C#\\car\\car\\Program.cs",
+              "RelativeToolTip": "car\\Program.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAABwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T09:40:26.041Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

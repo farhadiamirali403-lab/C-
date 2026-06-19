@@ -1,0 +1,16 @@
+D:\school progict\C#\hrakat moues\hrakat moues\obj\Debug\net8.0-windows\hrakat_moues.Form1.resources
+D:\school progict\C#\hrakat moues\hrakat moues\obj\Debug\net8.0-windows\hrakat moues.csproj.GenerateResource.cache
+D:\school progict\C#\hrakat moues\hrakat moues\obj\Debug\net8.0-windows\hrakat moues.GeneratedMSBuildEditorConfig.editorconfig
+D:\school progict\C#\hrakat moues\hrakat moues\obj\Debug\net8.0-windows\hrakat moues.AssemblyInfoInputs.cache
+D:\school progict\C#\hrakat moues\hrakat moues\obj\Debug\net8.0-windows\hrakat moues.AssemblyInfo.cs
+D:\school progict\C#\hrakat moues\hrakat moues\obj\Debug\net8.0-windows\hrakat moues.csproj.CoreCompileInputs.cache
+D:\school progict\C#\hrakat moues\hrakat moues\bin\Debug\net8.0-windows\hrakat moues.exe
+D:\school progict\C#\hrakat moues\hrakat moues\bin\Debug\net8.0-windows\hrakat moues.deps.json
+D:\school progict\C#\hrakat moues\hrakat moues\bin\Debug\net8.0-windows\hrakat moues.runtimeconfig.json
+D:\school progict\C#\hrakat moues\hrakat moues\bin\Debug\net8.0-windows\hrakat moues.dll
+D:\school progict\C#\hrakat moues\hrakat moues\bin\Debug\net8.0-windows\hrakat moues.pdb
+D:\school progict\C#\hrakat moues\hrakat moues\obj\Debug\net8.0-windows\hrakat moues.dll
+D:\school progict\C#\hrakat moues\hrakat moues\obj\Debug\net8.0-windows\refint\hrakat moues.dll
+D:\school progict\C#\hrakat moues\hrakat moues\obj\Debug\net8.0-windows\hrakat moues.pdb
+D:\school progict\C#\hrakat moues\hrakat moues\obj\Debug\net8.0-windows\hrakat moues.genruntimeconfig.cache
+D:\school progict\C#\hrakat moues\hrakat moues\obj\Debug\net8.0-windows\ref\hrakat moues.dll

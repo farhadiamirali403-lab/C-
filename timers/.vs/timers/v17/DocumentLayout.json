@@ -1,0 +1,65 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\school progict\\C#\\timers\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7F20BA-4B20-4CB8-9BAF-AFE2C32A1453}|timers\\timers.csproj|d:\\school progict\\c#\\timers\\timers\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6E7F20BA-4B20-4CB8-9BAF-AFE2C32A1453}|timers\\timers.csproj|solutionrelative:timers\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7F20BA-4B20-4CB8-9BAF-AFE2C32A1453}|timers\\timers.csproj|d:\\school progict\\c#\\timers\\timers\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E7F20BA-4B20-4CB8-9BAF-AFE2C32A1453}|timers\\timers.csproj|solutionrelative:timers\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 57,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a0c5197d-0ac7-4b63-97cd-8872a789d233}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\school progict\\C#\\timers\\timers\\Form1.cs",
+              "RelativeDocumentMoniker": "timers\\Form1.cs",
+              "ToolTip": "D:\\school progict\\C#\\timers\\timers\\Form1.cs",
+              "RelativeToolTip": "timers\\Form1.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAwwDIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T07:02:40.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\school progict\\C#\\timers\\timers\\Form1.cs",
+              "RelativeDocumentMoniker": "timers\\Form1.cs",
+              "ToolTip": "D:\\school progict\\C#\\timers\\timers\\Form1.cs [Design]",
+              "RelativeToolTip": "timers\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T07:00:10.735Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

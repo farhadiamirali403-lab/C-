@@ -1,0 +1,14 @@
+D:\school progict\for\for\bin\Debug\net8.0\for.exe
+D:\school progict\for\for\bin\Debug\net8.0\for.deps.json
+D:\school progict\for\for\bin\Debug\net8.0\for.runtimeconfig.json
+D:\school progict\for\for\bin\Debug\net8.0\for.dll
+D:\school progict\for\for\bin\Debug\net8.0\for.pdb
+D:\school progict\for\for\obj\Debug\net8.0\for.GeneratedMSBuildEditorConfig.editorconfig
+D:\school progict\for\for\obj\Debug\net8.0\for.AssemblyInfoInputs.cache
+D:\school progict\for\for\obj\Debug\net8.0\for.AssemblyInfo.cs
+D:\school progict\for\for\obj\Debug\net8.0\for.csproj.CoreCompileInputs.cache
+D:\school progict\for\for\obj\Debug\net8.0\for.dll
+D:\school progict\for\for\obj\Debug\net8.0\refint\for.dll
+D:\school progict\for\for\obj\Debug\net8.0\for.pdb
+D:\school progict\for\for\obj\Debug\net8.0\for.genruntimeconfig.cache
+D:\school progict\for\for\obj\Debug\net8.0\ref\for.dll

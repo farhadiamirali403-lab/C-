@@ -1,0 +1,14 @@
+D:\school progict\C#\car\car\bin\Debug\net8.0\car.exe
+D:\school progict\C#\car\car\bin\Debug\net8.0\car.deps.json
+D:\school progict\C#\car\car\bin\Debug\net8.0\car.runtimeconfig.json
+D:\school progict\C#\car\car\bin\Debug\net8.0\car.dll
+D:\school progict\C#\car\car\bin\Debug\net8.0\car.pdb
+D:\school progict\C#\car\car\obj\Debug\net8.0\car.GeneratedMSBuildEditorConfig.editorconfig
+D:\school progict\C#\car\car\obj\Debug\net8.0\car.AssemblyInfoInputs.cache
+D:\school progict\C#\car\car\obj\Debug\net8.0\car.AssemblyInfo.cs
+D:\school progict\C#\car\car\obj\Debug\net8.0\car.csproj.CoreCompileInputs.cache
+D:\school progict\C#\car\car\obj\Debug\net8.0\car.dll
+D:\school progict\C#\car\car\obj\Debug\net8.0\refint\car.dll
+D:\school progict\C#\car\car\obj\Debug\net8.0\car.pdb
+D:\school progict\C#\car\car\obj\Debug\net8.0\car.genruntimeconfig.cache
+D:\school progict\C#\car\car\obj\Debug\net8.0\ref\car.dll

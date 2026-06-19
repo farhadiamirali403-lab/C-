@@ -1,0 +1,17 @@
+D:\school progict\C#\pic1\pic1\bin\Debug\net8.0-windows\pic1.exe
+D:\school progict\C#\pic1\pic1\bin\Debug\net8.0-windows\pic1.deps.json
+D:\school progict\C#\pic1\pic1\bin\Debug\net8.0-windows\pic1.runtimeconfig.json
+D:\school progict\C#\pic1\pic1\bin\Debug\net8.0-windows\pic1.dll
+D:\school progict\C#\pic1\pic1\bin\Debug\net8.0-windows\pic1.pdb
+D:\school progict\C#\pic1\pic1\obj\Debug\net8.0-windows\pic1.Form1.resources
+D:\school progict\C#\pic1\pic1\obj\Debug\net8.0-windows\pic1.Properties.Resources.resources
+D:\school progict\C#\pic1\pic1\obj\Debug\net8.0-windows\pic1.csproj.GenerateResource.cache
+D:\school progict\C#\pic1\pic1\obj\Debug\net8.0-windows\pic1.GeneratedMSBuildEditorConfig.editorconfig
+D:\school progict\C#\pic1\pic1\obj\Debug\net8.0-windows\pic1.AssemblyInfoInputs.cache
+D:\school progict\C#\pic1\pic1\obj\Debug\net8.0-windows\pic1.AssemblyInfo.cs
+D:\school progict\C#\pic1\pic1\obj\Debug\net8.0-windows\pic1.csproj.CoreCompileInputs.cache
+D:\school progict\C#\pic1\pic1\obj\Debug\net8.0-windows\pic1.dll
+D:\school progict\C#\pic1\pic1\obj\Debug\net8.0-windows\refint\pic1.dll
+D:\school progict\C#\pic1\pic1\obj\Debug\net8.0-windows\pic1.pdb
+D:\school progict\C#\pic1\pic1\obj\Debug\net8.0-windows\pic1.genruntimeconfig.cache
+D:\school progict\C#\pic1\pic1\obj\Debug\net8.0-windows\ref\pic1.dll
